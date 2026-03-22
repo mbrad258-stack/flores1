@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .flor { 
+      width:100px; 
+      animation: crecer 2s forwards; 
+    }
+    @keyframes crecer { 
+      from {transform:scale(0);} 
+      to {transform:scale(1);} 
+    }
+    .campo { 
+      display:flex; 
+      gap:10px; 
+      margin-top:20px; 
+    }
+  </style>
+</head>
+<body>
+  <!-- Flor principal -->
+  <img src="flor.png" class="flor" id="florPrincipal">
+
+  <!-- Contenedor de varias flores (oculto al inicio) -->
+  <div class="campo" id="campo" style="display:none;">
+    <img src="flor.png" class="flor">
+    <img src="flor.png" class="flor">
+    <img src="flor.png" class="flor">
+    <img src="flor.png" class="flor">
+  </div>
+
+  <script>
+    // Después de 3 segundos, mostrar el campo de flores
+    setTimeout(()=>{ 
+      document.getElementById("campo").style.display="flex"; 
+    }, 3000);
+  </script>
+</body>
+</html>
